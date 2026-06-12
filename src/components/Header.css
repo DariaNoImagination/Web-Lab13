@@ -1,0 +1,51 @@
+.header {
+    background: #00688B;
+    height: 60px;
+}
+
+.mainmenu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    height: 60px;
+    color: #E0FFFF;
+    font-size: 20px;
+    overflow: hidden;
+}
+
+.mainmenu li {
+    float: left;
+    margin: 18px 40px 0 30px;
+}
+
+.mainmenu li.logo {
+    margin: 0;
+}
+
+.mainmenu li.last {
+    float: right;
+    color: #E0FFFF;
+    font-size: 20px;
+    margin: 18px 30px 0 0;
+}
+.mainmenu li a {
+    color: #E0FFFF;
+    text-decoration: none;
+}
+
+.mainmenu li a:hover {
+    color: #7FFFD4;
+}
+
+.logo {
+    width: 70px;
+    height: 60px;
+    background-size: contain;
+}
+
+.clear {
+    clear: both;
+}
+
+
+

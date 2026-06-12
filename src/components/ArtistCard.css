@@ -1,0 +1,129 @@
+
+.artist-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.artist-item {
+    display: flex;
+    align-items: stretch;
+    gap: 25px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.artist-item:hover {
+    box-shadow: 0 6px 20px rgba(0, 206, 209, 0.15);
+}
+
+/* Контейнер для фото */
+.artist-photo-container {
+    flex-shrink: 0;
+}
+
+.artist-thumb {
+    width: 220px;
+    height: 180px;
+    border-radius: 12px;
+    object-fit: cover;
+    object-position: center top;
+    border: 3px solid #48D1CC;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.no-photo {
+    width: 220px;
+    height: 180px;
+    background: linear-gradient(135deg, #48D1CC, #00688B);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    color: white;
+}
+
+/* Информация об исполнителе */
+.artist-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 250px;
+}
+
+.artist-top {
+    flex: 1;
+}
+
+.artist-info h2 {
+    margin: 0 0 10px 0;
+    color: #00688B;
+    font-size: 24px;
+}
+
+.artist-info p {
+    margin: 6px 0;
+    color: #555;
+    line-height: 1.4;
+}
+
+.artist-info p strong {
+    color: #48D1CC;
+}
+
+/* Кнопка "Подробнее" */
+.detail-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: #48D1CC;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+.detail-link:hover {
+    color: #00688B;
+    text-decoration: underline;
+}
+
+/* Нижняя часть карточки */
+.artist-bottom {
+    margin-top: 15px;
+    padding-top: 12px;
+    border-top: 1px solid #eee;
+    text-align: right;
+}
+
+/* Кнопка избранного */
+.favorite-btn {
+    background: none;
+    border: 1px solid #48D1CC;
+    padding: 6px 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.2s;
+    color: #08060d;
+}
+
+.favorite-btn.active {
+    background: #48D1CC;
+    color: white;
+}
+
+.favorite-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
